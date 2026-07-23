@@ -2,7 +2,7 @@
 import streamlit as st
 import requests
 
-API_URL = "http://localhost:8000/predict"  # change this later when deployed
+API_URL = "https://iris-flower-classifier-zwa6.onrender.com/"  # change this later when deployed
 
 st.set_page_config(page_title="Iris Classifier", page_icon="🌸")
 st.title("🌸 Iris Flower Classifier")
