@@ -1,10 +1,10 @@
 # Iris Classifier — MLOps Capstone
-https://iris-flower-classifier-cpaw9cuv9oexuebhnuhh2d.streamlit.app/
+
 A production-style ML web app: FastAPI backend + Streamlit frontend, containerized with Docker, deployed on Render.
 
 ## Live Demo
-- API docs: https://iris-api-xxxx.onrender.com/docs
-- Frontend: https://your-app.streamlit.app
+- API docs: https://iris-flower-classifier-zwa6.onrender.com/
+- Frontend: https://iris-flower-classifier-cpaw9cuv9oexuebhnuhh2d.streamlit.app/
 
 ## Project Structure
 - `/model` — trained model (.pkl)
