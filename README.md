@@ -17,7 +17,7 @@ A production-style ML web app: FastAPI backend + Streamlit frontend, containeriz
 
 1. Clone the repo and create a virtual environment:
    git clone https://github.com/kakdekrupa/Iris-Flower-Classifier.git
-   cd YOUR_REPO
+   cd Iris-Flower-Classifier
    python -m venv venv
    source venv/bin/activate   # Windows: venv\Scripts\activate
 
